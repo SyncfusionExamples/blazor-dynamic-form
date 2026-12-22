@@ -1,16 +1,25 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <TargetFramework>net7.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Syncfusion.Blazor.Calendars" Version="23.1.40" />
-    <PackageReference Include="Syncfusion.Blazor.DropDowns" Version="23.1.40" />
-    <PackageReference Include="Syncfusion.Blazor.Inputs" Version="23.1.40" />
-    <PackageReference Include="Syncfusion.Blazor.Themes" Version="23.1.40" />
+    <PackageReference Include="Syncfusion.Blazor.Calendars">
+      <Version>35.2.13</Version>
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Blazor.DropDowns">
+      <Version>35.2.13</Version>
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Blazor.Inputs">
+      <Version>35.2.13</Version>
+    </PackageReference>
+    <PackageReference Include="Syncfusion.Blazor.Themes">
+      <Version>35.2.13</Version>
+    </PackageReference>
   </ItemGroup>
 
 </Project>
